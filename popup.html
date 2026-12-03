@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DOI Finder</title>
+<style>
+:root{color-scheme:light dark;--bg:#FFF8F3;--tx:#2B1D14;--sub:#7A6455;--bd:#EBD9CB;--ac:#C2410C;--acbg:#FDE7D9;--warn:#7A4F00}
+@media (prefers-color-scheme:dark){:root{--bg:#1C1511;--tx:#F5E9E0;--sub:#B9A595;--bd:#44352B;--ac:#FF9A62;--acbg:#38251A;--warn:#E8B24A}}
+*{box-sizing:border-box}
+body{margin:0;width:380px;max-height:580px;overflow-y:auto;padding:16px;background:var(--bg);color:var(--tx);font:14px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+h1{font-size:16px;margin:0 0 4px}.sub{color:var(--sub);font-size:12px}
+textarea{width:100%;min-height:62px;resize:vertical;border:1px solid var(--bd);border-radius:8px;padding:8px 10px;margin:10px 0 8px;background:transparent;color:inherit;font:inherit}
+button.go{height:38px;border-radius:8px;border:0;background:var(--ac);font:inherit;font-weight:600;cursor:pointer;width:100%;color:#fff}
+button.go:disabled{opacity:.6;cursor:progress}
+@media (prefers-color-scheme:dark){button.go{color:#1C1008}}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.res{margin-top:10px;padding:10px;border:1px solid var(--bd);border-radius:8px}
+.res .t{font-weight:600;overflow-wrap:anywhere}.res .m{color:var(--sub);font-size:12px}
+.badge{display:inline-block;font-size:11px;padding:0 8px;border-radius:10px;background:var(--acbg);color:var(--ac);margin-inline-end:6px}
+.badge.possible,.badge.weak{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+.badge.type{background:transparent;border:1px solid var(--bd);color:var(--sub)}
+.doi{display:flex;gap:8px;align-items:center;margin-top:6px}.doi code{flex:1;overflow-wrap:anywhere;font-size:12px}
+.doi button{height:28px;border-radius:6px;border:1px solid var(--bd);background:transparent;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+a{color:var(--ac)}
+</style></head>
+<body><div id="app"></div><script type="module" src="popup.js"></script></body></html>

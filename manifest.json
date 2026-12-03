@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "DOI Finder",
+  "version": "0.2.0",
+  "description": "Type a paper's title and get its DOI. Shows the closest matches so you can confirm the right one. Only the title you type is sent to Crossref.",
+  "minimum_chrome_version": "110",
+  "icons": { "16": "icons/icon-16.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": {
+    "default_title": "DOI Finder",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "48": "icons/icon-48.png" }
+  },
+  "host_permissions": ["https://api.crossref.org/*"]
+}
