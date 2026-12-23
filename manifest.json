@@ -1,14 +1,23 @@
 {
   "manifest_version": 3,
-  "name": "DOI Finder",
-  "version": "0.2.0",
-  "description": "Type a paper's title and get its DOI. Shows the closest matches so you can confirm the right one. Only the title you type is sent to Crossref.",
+  "name": "یابندهٔ DOI",
+  "version": "0.3.0",
+  "description": "عنوان مقاله را بنویسید و DOI آن را بگیرید. نزدیک‌ترین نتیجه‌ها نشان داده می‌شود تا مورد درست را تأیید کنید. فقط عنوانی که می‌نویسید به Crossref فرستاده می‌شود.",
   "minimum_chrome_version": "110",
-  "icons": { "16": "icons/icon-16.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
-  "action": {
-    "default_title": "DOI Finder",
-    "default_popup": "popup.html",
-    "default_icon": { "16": "icons/icon-16.png", "48": "icons/icon-48.png" }
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
   },
-  "host_permissions": ["https://api.crossref.org/*"]
+  "action": {
+    "default_title": "یابندهٔ DOI",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "host_permissions": [
+    "https://api.crossref.org/*"
+  ]
 }
