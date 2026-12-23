@@ -1,10 +1,17 @@
-# DOI Finder
+# یابندهٔ DOI
 
-1. Open `chrome://extensions`, turn on **Developer mode**.
-2. Click **Load unpacked** and choose this folder.
-3. Pin the extension, click it, type a paper title, press Enter.
+عنوان مقاله را بنویسید یا بچسبانید و Enter بزنید. نزدیک‌ترین نتیجه‌های Crossref با میزان شباهت نشان داده می‌شوند تا DOI درست را انتخاب کنید.
 
-Run the tests (optional): `node test.mjs`
+## نصب (آزمایشی)
+1. فایل zip را در یک **پوشهٔ دائمی** باز کنید و بعد از نصب جابه‌جایش نکنید.
+2. `chrome://extensions` را باز کنید و **Developer mode** را روشن کنید.
+3. **Load unpacked** را بزنید و همین پوشه را انتخاب کنید.
+4. افزونه را سنجاق کنید، روی آن بزنید، عنوان مقاله را بنویسید و Enter بزنید.
+
+## حریم خصوصی
+فقط عنوانی که می‌نویسید به Crossref (api.crossref.org) فرستاده می‌شود. چیزی ذخیره نمی‌شود و افزونه به محتوای صفحه‌ها دسترسی ندارد.
+
+اجرای آزمون‌ها (اختیاری): `node test.mjs`
 
 ## سازنده و پشتیبانی
 ساخته و توسعه‌یافته توسط Dr. Fzarei، با حمایت مرکز پژوهش و سبک زندگی دانشگاه تربیت مدرس.
