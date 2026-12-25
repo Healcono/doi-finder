@@ -43,7 +43,7 @@ function card(r) {
     h('div', { class: 't', dir: 'auto' }, r.title),
     meta ? h('div', { class: 'm', dir: 'auto' }, meta) : null,
     h('div', { class: 'doi' }, h('code', {}, r.doi), copy,
-      h('a', { href: 'https://doi.org/' + encodeURI(r.doi), target: '_blank', rel: 'noopener noreferrer' }, 'باز کردن')));
+      h('a', { href: 'https://doi.org/' + encodeURI(r.doi).replace(/[#?]/g, encodeURIComponent), target: '_blank', rel: 'noopener noreferrer' }, 'باز کردن')));
 }
 
 async function run() {
@@ -65,7 +65,7 @@ async function run() {
 
 go.addEventListener('click', run);
 document.getElementById('app').append(
-  h('h1', {}, 'یابندهٔ DOI'), h('div', { class: 'sub' }, 'عنوان مقاله را بنویسید تا DOI آن پیدا شود.'), input, go, out,
+  h('div', { class: 'cafe-head' }, h('img', { src: 'cup.svg', alt: '' }), h('div', {}, h('h1', {}, 'یابندهٔ DOI'), h('div', { class: 'sub' }, 'عنوان مقاله را بنویسید تا DOI آن پیدا شود.'))), input, go, out,
   h('p', { class: 'sub' }, 'منبع داده: Crossref. فقط عنوانی که می‌نویسید فرستاده می‌شود و چیز دیگری ذخیره یا ارسال نمی‌شود.'));
 input.addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!go.disabled) run(); }

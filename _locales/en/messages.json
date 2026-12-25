@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "DOI Finder"
+  },
+  "shortName": {
+    "message": "DOI Finder"
+  },
+  "description": {
+    "message": "Type a paper title and get its DOI from Crossref. Only the title you type is sent. In Persian. By Café Healcono."
+  }
+}
